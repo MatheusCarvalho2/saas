@@ -1,0 +1,38 @@
+{
+  "errors": {
+    "loginFailed": "Error signing in",
+    "registerFailed": "Error creating account"
+  },
+  "access": {
+    "title": "Welcome",
+    "subtitle": "Sign in or create an account to continue",
+    "login": "Sign in",
+    "register": "Register"
+  },
+  "login": {
+    "title": "Sign in",
+    "description": "Use your email and password to access",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in..."
+  },
+  "register": {
+    "title": "Create account",
+    "description": "Fill in the details to sign up",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Create account",
+    "submitting": "Creating account..."
+  },
+  "common": {
+    "required": "Required",
+    "emailPlaceholder": "you@email.com",
+    "passwordPlaceholder": "••••••••",
+    "namePlaceholder": "Your name"
+  },
+  "accessTemplate": {
+    "quote": "Sign in to access your account and manage your budgets with ease."
+  }
+}

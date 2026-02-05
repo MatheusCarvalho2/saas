@@ -1,0 +1,38 @@
+{
+  "errors": {
+    "loginFailed": "Erro ao fazer login",
+    "registerFailed": "Erro ao criar conta"
+  },
+  "access": {
+    "title": "Bem-vindo",
+    "subtitle": "Entre ou crie uma conta para continuar",
+    "login": "Entrar",
+    "register": "Cadastrar"
+  },
+  "login": {
+    "title": "Entrar",
+    "description": "Use seu email e senha para acessar",
+    "email": "Email",
+    "password": "Senha",
+    "submit": "Entrar",
+    "submitting": "Entrando..."
+  },
+  "register": {
+    "title": "Criar conta",
+    "description": "Preencha os dados para se cadastrar",
+    "name": "Nome",
+    "email": "Email",
+    "password": "Senha",
+    "submit": "Criar conta",
+    "submitting": "Criando conta..."
+  },
+  "common": {
+    "required": "Obrigatório",
+    "emailPlaceholder": "seu@email.com",
+    "passwordPlaceholder": "••••••••",
+    "namePlaceholder": "Seu nome"
+  },
+  "accessTemplate": {
+    "quote": "Faça login para acessar sua conta e gerenciar seus orçamentos com facilidade."
+  }
+}
