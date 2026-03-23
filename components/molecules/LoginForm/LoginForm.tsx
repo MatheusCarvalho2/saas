@@ -27,6 +27,7 @@ export function LoginForm() {
     try {
       const res = await fetch("/api/auth/login", {
         method: "POST",
+        credentials: "include",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),
       })
@@ -37,7 +38,7 @@ export function LoginForm() {
         throw new Error(data.error ?? tErrors("loginFailed"))
       }
 
-      router.push("/")
+      router.push("/dashboard")
       router.refresh()
     } catch (err) {
       setError(err instanceof Error ? err.message : tErrors("loginFailed"))

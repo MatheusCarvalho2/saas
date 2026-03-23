@@ -1,0 +1,1 @@
+export { LocaleSync } from "./LocaleSync"

@@ -38,7 +38,7 @@ export function RegisterForm() {
         throw new Error(data.error ?? tErrors("registerFailed"))
       }
 
-      router.push("/")
+      router.push("/dashboard")
       router.refresh()
     } catch (err) {
       setError(err instanceof Error ? err.message : tErrors("registerFailed"))

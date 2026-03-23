@@ -34,5 +34,10 @@
   },
   "accessTemplate": {
     "quote": "Sign in to access your account and manage your budgets with ease."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Hello, {name}! Welcome to your dashboard.",
+    "logout": "Log out"
   }
 }

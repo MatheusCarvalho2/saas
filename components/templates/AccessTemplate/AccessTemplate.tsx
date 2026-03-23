@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl"
 import { AccessPanel } from "@/components/organisms/AccessPanel"
 import { AuroraBackground } from "@/components/backgrounds/AuroraBackground"
+import { LocaleSwitcher } from "@/components/LocaleSwitcher"
 import Image from "next/image"
 
 interface AccessTemplateProps {
@@ -44,6 +45,9 @@ export function AccessTemplate({ imageSrc, imageAlt = "Decoration" }: AccessTemp
 
       {/* Right side - Login/Register forms */}
       <main className="flex w-full flex-1 flex-col items-center justify-center p-8 lg:w-1/2">
+        <div className="absolute right-4 top-4">
+          <LocaleSwitcher />
+        </div>
         <div className="w-full max-w-md space-y-8">
           <div className="text-center">
             <h1 className="text-2xl font-bold tracking-tight">{t("title")}</h1>

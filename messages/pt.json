@@ -34,5 +34,10 @@
   },
   "accessTemplate": {
     "quote": "Faça login para acessar sua conta e gerenciar seus orçamentos com facilidade."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Olá, {name}! Bem-vindo ao painel.",
+    "logout": "Sair"
   }
 }
